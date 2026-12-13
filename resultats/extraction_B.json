@@ -1,0 +1,467 @@
+{
+ "variante": "B. few-shot (3 exemples)",
+ "resultats": [
+  {
+   "resultat": null,
+   "lisible": false,
+   "conforme": false,
+   "erreur": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 9.940707753s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '9s'}]}}",
+   "id": "T01"
+  },
+  {
+   "resultat": null,
+   "lisible": false,
+   "conforme": false,
+   "erreur": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 59.643181767s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '59s'}]}}",
+   "id": "T02"
+  },
+  {
+   "resultat": {
+    "brand": "toyota",
+    "model": "Yaris",
+    "year": 2019,
+    "mileage": 21500.0,
+    "transmission": "Automatic",
+    "fuelType": "Hybrid",
+    "engineSize": 1.5
+   },
+   "lisible": true,
+   "conforme": true,
+   "erreur": null,
+   "id": "T03"
+  },
+  {
+   "resultat": {
+    "brand": "skoda",
+    "model": "Octavia",
+    "year": 2016,
+    "mileage": 54000.0,
+    "transmission": "Manual",
+    "fuelType": "Petrol",
+    "engineSize": 1.4
+   },
+   "lisible": true,
+   "conforme": true,
+   "erreur": null,
+   "id": "T04"
+  },
+  {
+   "resultat": {
+    "brand": "vauxhall",
+    "model": "Corsa",
+    "year": 2014,
+    "mileage": 71000.0,
+    "transmission": "Manual",
+    "fuelType": "Petrol",
+    "engineSize": 1.2
+   },
+   "lisible": true,
+   "conforme": true,
+   "erreur": null,
+   "id": "T05"
+  },
+  {
+   "resultat": {
+    "brand": "hyundai",
+    "model": "Tucson",
+    "year": 2018,
+    "mileage": 33000.0,
+    "transmission": "Automatic",
+    "fuelType": "Diesel",
+    "engineSize": 1.7
+   },
+   "lisible": true,
+   "conforme": true,
+   "erreur": null,
+   "id": "T06"
+  },
+  {
+   "resultat": {
+    "brand": "ford",
+    "model": "Kuga",
+    "year": 2017,
+    "mileage": 58000.0,
+    "transmission": "Semi-Auto",
+    "fuelType": "Diesel",
+    "engineSize": 2.0
+   },
+   "lisible": true,
+   "conforme": true,
+   "erreur": null,
+   "id": "T07"
+  },
+  {
+   "resultat": {
+    "brand": "bmw",
+    "model": "X3",
+    "year": 2018,
+    "mileage": 45000.0,
+    "transmission": "Automatic",
+    "fuelType": "Diesel",
+    "engineSize": 2.0
+   },
+   "lisible": true,
+   "conforme": true,
+   "erreur": null,
+   "id": "T08"
+  },
+  {
+   "resultat": {
+    "brand": "mercedes",
+    "model": "E Class",
+    "year": 2016,
+    "mileage": 82000.0,
+    "transmission": "Automatic",
+    "fuelType": "Diesel",
+    "engineSize": 2.1
+   },
+   "lisible": true,
+   "conforme": true,
+   "erreur": null,
+   "id": "T09"
+  },
+  {
+   "resultat": {
+    "brand": "vauxhall",
+    "model": "Astra",
+    "year": 2013,
+    "mileage": 90000.0,
+    "transmission": "Manual",
+    "fuelType": "Diesel",
+    "engineSize": 1.7
+   },
+   "lisible": true,
+   "conforme": true,
+   "erreur": null,
+   "id": "T10"
+  },
+  {
+   "resultat": {
+    "brand": "volkswagen",
+    "model": "Golf",
+    "year": 2015,
+    "mileage": 68000.0,
+    "transmission": "Manual",
+    "fuelType": "Diesel",
+    "engineSize": 1.6
+   },
+   "lisible": true,
+   "conforme": true,
+   "erreur": null,
+   "id": "T11"
+  },
+  {
+   "resultat": {
+    "brand": "mercedes",
+    "model": "A Class",
+    "year": 2017,
+    "mileage": 24000.0,
+    "transmission": "Automatic",
+    "fuelType": "Petrol",
+    "engineSize": 1.6
+   },
+   "lisible": true,
+   "conforme": true,
+   "erreur": null,
+   "id": "T12"
+  },
+  {
+   "resultat": {
+    "brand": "ford",
+    "model": "Fiesta",
+    "year": 2019,
+    "mileage": 12500.0,
+    "transmission": "Manual",
+    "fuelType": "Petrol",
+    "engineSize": 1.0
+   },
+   "lisible": true,
+   "conforme": true,
+   "erreur": null,
+   "id": "T13"
+  },
+  {
+   "resultat": {
+    "brand": "audi",
+    "model": "A1",
+    "year": 2016,
+    "mileage": 41000.0,
+    "transmission": "Automatic",
+    "fuelType": "Petrol",
+    "engineSize": 1.4
+   },
+   "lisible": true,
+   "conforme": true,
+   "erreur": null,
+   "id": "T14"
+  },
+  {
+   "resultat": {
+    "brand": "volkswagen",
+    "model": "Polo",
+    "year": 2017,
+    "mileage": 39776.0,
+    "transmission": "Manual",
+    "fuelType": "Petrol",
+    "engineSize": 1.0
+   },
+   "lisible": true,
+   "conforme": true,
+   "erreur": null,
+   "id": "T15"
+  },
+  {
+   "resultat": {
+    "brand": "toyota",
+    "model": "Auris",
+    "year": 2015,
+    "mileage": 74580.0,
+    "transmission": "Automatic",
+    "fuelType": "Hybrid",
+    "engineSize": 1.8
+   },
+   "lisible": true,
+   "conforme": true,
+   "erreur": null,
+   "id": "T16"
+  },
+  {
+   "resultat": {
+    "brand": "skoda",
+    "model": "Fabia",
+    "year": 2018,
+    "mileage": 27967.0,
+    "transmission": "Manual",
+    "fuelType": "Petrol",
+    "engineSize": 1.0
+   },
+   "lisible": true,
+   "conforme": true,
+   "erreur": null,
+   "id": "T17"
+  },
+  {
+   "resultat": {
+    "brand": "bmw",
+    "model": "1 Series",
+    "year": 2014,
+    "mileage": 93225.59664387818,
+    "transmission": "Manual",
+    "fuelType": "Diesel",
+    "engineSize": 2.0
+   },
+   "lisible": true,
+   "conforme": true,
+   "erreur": null,
+   "id": "T18"
+  },
+  {
+   "resultat": {
+    "brand": "ford",
+    "model": "Focus",
+    "year": 2016,
+    "mileage": 49000.0,
+    "transmission": "Manual",
+    "fuelType": "Petrol",
+    "engineSize": null
+   },
+   "lisible": true,
+   "conforme": true,
+   "erreur": null,
+   "id": "T19"
+  },
+  {
+   "resultat": null,
+   "lisible": false,
+   "conforme": false,
+   "erreur": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 28.012818035s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '28s'}]}}",
+   "id": "T20"
+  },
+  {
+   "resultat": null,
+   "lisible": false,
+   "conforme": false,
+   "erreur": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 17.774428485s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '17s'}]}}",
+   "id": "T21"
+  },
+  {
+   "resultat": null,
+   "lisible": false,
+   "conforme": false,
+   "erreur": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 7.449940674s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '7s'}]}}",
+   "id": "T22"
+  },
+  {
+   "resultat": null,
+   "lisible": false,
+   "conforme": false,
+   "erreur": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 57.009510387s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '57s'}]}}",
+   "id": "T23"
+  },
+  {
+   "resultat": {
+    "brand": "ford",
+    "model": "Mondeo",
+    "year": 2015,
+    "mileage": 78000.0,
+    "transmission": "Manual",
+    "fuelType": "Diesel",
+    "engineSize": 2.0
+   },
+   "lisible": true,
+   "conforme": true,
+   "erreur": null,
+   "id": "T24"
+  },
+  {
+   "resultat": {
+    "brand": "volkswagen",
+    "model": "Passat",
+    "year": 2016,
+    "mileage": 95000.0,
+    "transmission": "Automatic",
+    "fuelType": "Diesel",
+    "engineSize": 2.0
+   },
+   "lisible": true,
+   "conforme": true,
+   "erreur": null,
+   "id": "T25"
+  },
+  {
+   "resultat": {
+    "brand": "skoda",
+    "model": "Octavia",
+    "year": 2017,
+    "mileage": 30000.0,
+    "transmission": "Semi-Auto",
+    "fuelType": "Petrol",
+    "engineSize": 2.0
+   },
+   "lisible": true,
+   "conforme": true,
+   "erreur": null,
+   "id": "T26"
+  },
+  {
+   "resultat": {
+    "brand": "bmw",
+    "model": "5 Series",
+    "year": 2016,
+    "mileage": 70000.0,
+    "transmission": "Automatic",
+    "fuelType": "Diesel",
+    "engineSize": 2.0
+   },
+   "lisible": true,
+   "conforme": true,
+   "erreur": null,
+   "id": "T27"
+  },
+  {
+   "resultat": {
+    "brand": "ford",
+    "model": "Fiesta",
+    "year": 2017,
+    "mileage": 36000.0,
+    "transmission": "Manual",
+    "fuelType": "Petrol",
+    "engineSize": 1.1
+   },
+   "lisible": true,
+   "conforme": true,
+   "erreur": null,
+   "id": "T28"
+  },
+  {
+   "resultat": {
+    "brand": "vauxhall",
+    "model": "Mokka",
+    "year": 2014,
+    "mileage": 59000.0,
+    "transmission": "Automatic",
+    "fuelType": "Petrol",
+    "engineSize": 1.4
+   },
+   "lisible": true,
+   "conforme": true,
+   "erreur": null,
+   "id": "T29"
+  },
+  {
+   "resultat": {
+    "brand": "mercedes",
+    "model": "A Class",
+    "year": 2019,
+    "mileage": 9800.0,
+    "transmission": "Semi-Auto",
+    "fuelType": "Petrol",
+    "engineSize": 1.3
+   },
+   "lisible": true,
+   "conforme": true,
+   "erreur": null,
+   "id": "T30"
+  },
+  {
+   "resultat": {
+    "brand": "toyota",
+    "model": "Aygo",
+    "year": 2017,
+    "mileage": 28000.0,
+    "transmission": "Manual",
+    "fuelType": "Petrol",
+    "engineSize": 1.0
+   },
+   "lisible": true,
+   "conforme": true,
+   "erreur": null,
+   "id": "T31"
+  },
+  {
+   "resultat": {
+    "brand": "volkswagen",
+    "model": "Up",
+    "year": 2016,
+    "mileage": 33000.0,
+    "transmission": "Manual",
+    "fuelType": "Petrol",
+    "engineSize": 1.0
+   },
+   "lisible": true,
+   "conforme": true,
+   "erreur": null,
+   "id": "T32"
+  },
+  {
+   "resultat": {
+    "brand": null,
+    "model": "208",
+    "year": 2018,
+    "mileage": 25000.0,
+    "transmission": "Manual",
+    "fuelType": "Petrol",
+    "engineSize": 1.2
+   },
+   "lisible": true,
+   "conforme": true,
+   "erreur": null,
+   "id": "T33"
+  },
+  {
+   "resultat": {
+    "brand": null,
+    "model": "Model 3",
+    "year": 2019,
+    "mileage": 20000.0,
+    "transmission": "Automatic",
+    "fuelType": null,
+    "engineSize": null
+   },
+   "lisible": true,
+   "conforme": true,
+   "erreur": null,
+   "id": "T34"
+  }
+ ]
+}

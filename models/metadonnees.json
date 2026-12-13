@@ -1,0 +1,1264 @@
+{
+  "features": [
+    "brand",
+    "model",
+    "year",
+    "mileage",
+    "transmission",
+    "fuelType",
+    "engineSize"
+  ],
+  "depth": 8,
+  "nettoyage_prix_aberrants": true,
+  "modeles_par_marque": {
+    "audi": [
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "A5",
+      "A6",
+      "A7",
+      "A8",
+      "Q2",
+      "Q3",
+      "Q5",
+      "Q7",
+      "Q8",
+      "R8",
+      "RS3",
+      "RS4",
+      "RS5",
+      "RS6",
+      "RS7",
+      "S3",
+      "S4",
+      "S5",
+      "S8",
+      "SQ5",
+      "SQ7",
+      "TT"
+    ],
+    "bmw": [
+      "1 Series",
+      "2 Series",
+      "3 Series",
+      "4 Series",
+      "5 Series",
+      "6 Series",
+      "7 Series",
+      "8 Series",
+      "M2",
+      "M3",
+      "M4",
+      "M5",
+      "M6",
+      "X1",
+      "X2",
+      "X3",
+      "X4",
+      "X5",
+      "X6",
+      "X7",
+      "Z3",
+      "Z4",
+      "i8"
+    ],
+    "ford": [
+      "B-MAX",
+      "C-MAX",
+      "EcoSport",
+      "Edge",
+      "Escort",
+      "Fiesta",
+      "Focus",
+      "Fusion",
+      "Galaxy",
+      "Grand C-MAX",
+      "Grand Tourneo Connect",
+      "KA",
+      "Ka+",
+      "Kuga",
+      "Mondeo",
+      "Mustang",
+      "Puma",
+      "Ranger",
+      "S-MAX",
+      "Streetka",
+      "Tourneo Connect",
+      "Tourneo Custom",
+      "Transit Tourneo"
+    ],
+    "hyundai": [
+      "Accent",
+      "Amica",
+      "Getz",
+      "I10",
+      "I20",
+      "I30",
+      "I40",
+      "I800",
+      "IX20",
+      "IX35",
+      "Ioniq",
+      "Kona",
+      "Santa Fe",
+      "Terracan",
+      "Tucson",
+      "Veloster"
+    ],
+    "mercedes": [
+      "180",
+      "200",
+      "220",
+      "A Class",
+      "B Class",
+      "C Class",
+      "CL Class",
+      "CLA Class",
+      "CLC Class",
+      "CLK",
+      "CLS Class",
+      "E Class",
+      "G Class",
+      "GL Class",
+      "GLA Class",
+      "GLB Class",
+      "GLC Class",
+      "GLE Class",
+      "GLS Class",
+      "M Class",
+      "R Class",
+      "S Class",
+      "SL CLASS",
+      "SLK",
+      "V Class",
+      "X-CLASS"
+    ],
+    "skoda": [
+      "Citigo",
+      "Fabia",
+      "Kamiq",
+      "Karoq",
+      "Kodiaq",
+      "Octavia",
+      "Rapid",
+      "Roomster",
+      "Scala",
+      "Superb",
+      "Yeti",
+      "Yeti Outdoor"
+    ],
+    "toyota": [
+      "Auris",
+      "Avensis",
+      "Aygo",
+      "C-HR",
+      "Camry",
+      "Corolla",
+      "GT86",
+      "Hilux",
+      "IQ",
+      "Land Cruiser",
+      "PROACE VERSO",
+      "Prius",
+      "RAV4",
+      "Supra",
+      "Urban Cruiser",
+      "Verso",
+      "Verso-S",
+      "Yaris"
+    ],
+    "vauxhall": [
+      "Adam",
+      "Agila",
+      "Antara",
+      "Astra",
+      "Cascada",
+      "Combo Life",
+      "Corsa",
+      "Crossland X",
+      "GTC",
+      "Grandland X",
+      "Insignia",
+      "Kadjar",
+      "Meriva",
+      "Mokka",
+      "Mokka X",
+      "Tigra",
+      "Vectra",
+      "Viva",
+      "Vivaro",
+      "Zafira",
+      "Zafira Tourer"
+    ],
+    "volkswagen": [
+      "Amarok",
+      "Arteon",
+      "Beetle",
+      "CC",
+      "Caddy",
+      "Caddy Life",
+      "Caddy Maxi",
+      "Caddy Maxi Life",
+      "California",
+      "Caravelle",
+      "Eos",
+      "Fox",
+      "Golf",
+      "Golf SV",
+      "Jetta",
+      "Passat",
+      "Polo",
+      "Scirocco",
+      "Sharan",
+      "Shuttle",
+      "T-Cross",
+      "T-Roc",
+      "Tiguan",
+      "Tiguan Allspace",
+      "Touareg",
+      "Touran",
+      "Up"
+    ]
+  },
+  "valeurs": {
+    "transmission": [
+      "Manual",
+      "Automatic",
+      "Semi-Auto"
+    ],
+    "fuelType": [
+      "Petrol",
+      "Diesel",
+      "Hybrid"
+    ]
+  },
+  "bornes": {
+    "year": [
+      1991.0,
+      2020.0
+    ],
+    "mileage": [
+      1.0,
+      323000.0
+    ],
+    "engineSize": [
+      1.0,
+      6.6
+    ]
+  },
+  "defauts": {
+    "par_modele": {
+      "audi|A1": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.4
+      },
+      "audi|A3": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.6
+      },
+      "audi|A4": {
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "audi|A5": {
+        "transmission": "Automatic",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "audi|A6": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "audi|A7": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Diesel",
+        "engineSize": 3.0
+      },
+      "audi|A8": {
+        "transmission": "Automatic",
+        "fuelType": "Diesel",
+        "engineSize": 3.0
+      },
+      "audi|Q2": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.5
+      },
+      "audi|Q3": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 2.0
+      },
+      "audi|Q5": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "audi|Q7": {
+        "transmission": "Automatic",
+        "fuelType": "Diesel",
+        "engineSize": 3.0
+      },
+      "audi|Q8": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Diesel",
+        "engineSize": 3.0
+      },
+      "audi|R8": {
+        "transmission": "Automatic",
+        "fuelType": "Petrol",
+        "engineSize": 5.2
+      },
+      "audi|RS3": {
+        "transmission": "Automatic",
+        "fuelType": "Petrol",
+        "engineSize": 2.5
+      },
+      "audi|RS4": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Petrol",
+        "engineSize": 2.9
+      },
+      "audi|RS5": {
+        "transmission": "Automatic",
+        "fuelType": "Petrol",
+        "engineSize": 2.9
+      },
+      "audi|RS6": {
+        "transmission": "Automatic",
+        "fuelType": "Petrol",
+        "engineSize": 4.0
+      },
+      "audi|RS7": {
+        "transmission": "Automatic",
+        "fuelType": "Petrol",
+        "engineSize": 4.0
+      },
+      "audi|S3": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 2.0
+      },
+      "audi|S4": {
+        "transmission": "Automatic",
+        "fuelType": "Petrol",
+        "engineSize": 3.0
+      },
+      "audi|S5": {
+        "transmission": "Automatic",
+        "fuelType": "Petrol",
+        "engineSize": 3.0
+      },
+      "audi|S8": {
+        "transmission": "Automatic",
+        "fuelType": "Petrol",
+        "engineSize": 4.0
+      },
+      "audi|SQ5": {
+        "transmission": "Automatic",
+        "fuelType": "Petrol",
+        "engineSize": 3.0
+      },
+      "audi|SQ7": {
+        "transmission": "Automatic",
+        "fuelType": "Diesel",
+        "engineSize": 4.0
+      },
+      "audi|TT": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 2.0
+      },
+      "bmw|1 Series": {
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "bmw|2 Series": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Petrol",
+        "engineSize": 2.0
+      },
+      "bmw|3 Series": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "bmw|4 Series": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "bmw|5 Series": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "bmw|6 Series": {
+        "transmission": "Automatic",
+        "fuelType": "Diesel",
+        "engineSize": 3.0
+      },
+      "bmw|7 Series": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Diesel",
+        "engineSize": 3.0
+      },
+      "bmw|8 Series": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Petrol",
+        "engineSize": 3.0
+      },
+      "bmw|M2": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Petrol",
+        "engineSize": 3.0
+      },
+      "bmw|M3": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Petrol",
+        "engineSize": 3.0
+      },
+      "bmw|M4": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Petrol",
+        "engineSize": 3.0
+      },
+      "bmw|M5": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Petrol",
+        "engineSize": 4.4
+      },
+      "bmw|M6": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Petrol",
+        "engineSize": 4.4
+      },
+      "bmw|X1": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "bmw|X2": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "bmw|X3": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "bmw|X4": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Diesel",
+        "engineSize": 3.0
+      },
+      "bmw|X5": {
+        "transmission": "Automatic",
+        "fuelType": "Diesel",
+        "engineSize": 3.0
+      },
+      "bmw|X6": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Diesel",
+        "engineSize": 3.0
+      },
+      "bmw|X7": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Diesel",
+        "engineSize": 3.0
+      },
+      "bmw|Z3": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.9
+      },
+      "bmw|Z4": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Petrol",
+        "engineSize": 2.0
+      },
+      "bmw|i8": {
+        "transmission": "Automatic",
+        "fuelType": "Hybrid",
+        "engineSize": 1.5
+      },
+      "ford|B-MAX": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.4
+      },
+      "ford|C-MAX": {
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 1.5
+      },
+      "ford|EcoSport": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.0
+      },
+      "ford|Edge": {
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "ford|Fiesta": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.0
+      },
+      "ford|Focus": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.5
+      },
+      "ford|Fusion": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.4
+      },
+      "ford|Galaxy": {
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "ford|Grand C-MAX": {
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 1.5
+      },
+      "ford|Grand Tourneo Connect": {
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 1.5
+      },
+      "ford|KA": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.2
+      },
+      "ford|Ka+": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.2
+      },
+      "ford|Kuga": {
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "ford|Mondeo": {
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "ford|Mustang": {
+        "transmission": "Automatic",
+        "fuelType": "Petrol",
+        "engineSize": 5.0
+      },
+      "ford|Puma": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.0
+      },
+      "ford|Ranger": {
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 3.2
+      },
+      "ford|S-MAX": {
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "ford|Streetka": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.6
+      },
+      "ford|Tourneo Connect": {
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 1.5
+      },
+      "ford|Tourneo Custom": {
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "ford|Transit Tourneo": {
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 2.2
+      },
+      "hyundai|Accent": {
+        "transmission": "Automatic",
+        "fuelType": "Petrol",
+        "engineSize": 1.3
+      },
+      "hyundai|Amica": {
+        "transmission": "Automatic",
+        "fuelType": "Petrol",
+        "engineSize": 1.1
+      },
+      "hyundai|Getz": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.1
+      },
+      "hyundai|I10": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.0
+      },
+      "hyundai|I20": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.2
+      },
+      "hyundai|I30": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.6
+      },
+      "hyundai|I40": {
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 1.7
+      },
+      "hyundai|I800": {
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 2.5
+      },
+      "hyundai|IX20": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.4
+      },
+      "hyundai|IX35": {
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 1.7
+      },
+      "hyundai|Ioniq": {
+        "transmission": "Automatic",
+        "fuelType": "Hybrid",
+        "engineSize": 1.6
+      },
+      "hyundai|Kona": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.0
+      },
+      "hyundai|Santa Fe": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Diesel",
+        "engineSize": 2.2
+      },
+      "hyundai|Terracan": {
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 2.9
+      },
+      "hyundai|Tucson": {
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 1.7
+      },
+      "hyundai|Veloster": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.6
+      },
+      "mercedes|180": {
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 1.5
+      },
+      "mercedes|220": {
+        "transmission": "Automatic",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "mercedes|A Class": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Diesel",
+        "engineSize": 1.5
+      },
+      "mercedes|B Class": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Diesel",
+        "engineSize": 1.6
+      },
+      "mercedes|C Class": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "mercedes|CL Class": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Diesel",
+        "engineSize": 2.1
+      },
+      "mercedes|CLA Class": {
+        "transmission": "Automatic",
+        "fuelType": "Diesel",
+        "engineSize": 2.1
+      },
+      "mercedes|CLC Class": {
+        "transmission": "Automatic",
+        "fuelType": "Petrol",
+        "engineSize": 1.6
+      },
+      "mercedes|CLK": {
+        "transmission": "Automatic",
+        "fuelType": "Diesel",
+        "engineSize": 2.7
+      },
+      "mercedes|CLS Class": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Diesel",
+        "engineSize": 2.9
+      },
+      "mercedes|E Class": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "mercedes|G Class": {
+        "transmission": "Automatic",
+        "fuelType": "Petrol",
+        "engineSize": 4.0
+      },
+      "mercedes|GL Class": {
+        "transmission": "Automatic",
+        "fuelType": "Diesel",
+        "engineSize": 2.1
+      },
+      "mercedes|GLA Class": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Diesel",
+        "engineSize": 2.1
+      },
+      "mercedes|GLB Class": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "mercedes|GLC Class": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Diesel",
+        "engineSize": 2.1
+      },
+      "mercedes|GLE Class": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Diesel",
+        "engineSize": 3.0
+      },
+      "mercedes|GLS Class": {
+        "transmission": "Automatic",
+        "fuelType": "Diesel",
+        "engineSize": 3.0
+      },
+      "mercedes|M Class": {
+        "transmission": "Automatic",
+        "fuelType": "Diesel",
+        "engineSize": 2.2
+      },
+      "mercedes|R Class": {
+        "transmission": "Automatic",
+        "fuelType": "Diesel",
+        "engineSize": 3.0
+      },
+      "mercedes|S Class": {
+        "transmission": "Automatic",
+        "fuelType": "Diesel",
+        "engineSize": 3.0
+      },
+      "mercedes|SL CLASS": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Petrol",
+        "engineSize": 2.1
+      },
+      "mercedes|SLK": {
+        "transmission": "Automatic",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "mercedes|V Class": {
+        "transmission": "Automatic",
+        "fuelType": "Diesel",
+        "engineSize": 2.1
+      },
+      "mercedes|X-CLASS": {
+        "transmission": "Automatic",
+        "fuelType": "Diesel",
+        "engineSize": 2.3
+      },
+      "skoda|Citigo": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.0
+      },
+      "skoda|Fabia": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.0
+      },
+      "skoda|Kamiq": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.5
+      },
+      "skoda|Karoq": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.5
+      },
+      "skoda|Kodiaq": {
+        "transmission": "Automatic",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "skoda|Octavia": {
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 1.6
+      },
+      "skoda|Rapid": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.2
+      },
+      "skoda|Roomster": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.2
+      },
+      "skoda|Scala": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.0
+      },
+      "skoda|Superb": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "skoda|Yeti": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.2
+      },
+      "skoda|Yeti Outdoor": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Petrol",
+        "engineSize": 1.2
+      },
+      "toyota|Auris": {
+        "transmission": "Automatic",
+        "fuelType": "Hybrid",
+        "engineSize": 1.8
+      },
+      "toyota|Avensis": {
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 1.8
+      },
+      "toyota|Aygo": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.0
+      },
+      "toyota|C-HR": {
+        "transmission": "Automatic",
+        "fuelType": "Hybrid",
+        "engineSize": 1.8
+      },
+      "toyota|Camry": {
+        "transmission": "Automatic",
+        "fuelType": "Hybrid",
+        "engineSize": 2.5
+      },
+      "toyota|Corolla": {
+        "transmission": "Automatic",
+        "fuelType": "Hybrid",
+        "engineSize": 1.8
+      },
+      "toyota|GT86": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 2.0
+      },
+      "toyota|Hilux": {
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 2.4
+      },
+      "toyota|IQ": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.0
+      },
+      "toyota|Land Cruiser": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Diesel",
+        "engineSize": 2.8
+      },
+      "toyota|PROACE VERSO": {
+        "transmission": "Automatic",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "toyota|Prius": {
+        "transmission": "Automatic",
+        "fuelType": "Hybrid",
+        "engineSize": 1.8
+      },
+      "toyota|RAV4": {
+        "transmission": "Automatic",
+        "fuelType": "Hybrid",
+        "engineSize": 2.35
+      },
+      "toyota|Supra": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Petrol",
+        "engineSize": 3.0
+      },
+      "toyota|Urban Cruiser": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.3
+      },
+      "toyota|Verso": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.6
+      },
+      "toyota|Verso-S": {
+        "transmission": "Automatic",
+        "fuelType": "Petrol",
+        "engineSize": 1.3
+      },
+      "toyota|Yaris": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.5
+      },
+      "vauxhall|Adam": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.2
+      },
+      "vauxhall|Agila": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.2
+      },
+      "vauxhall|Antara": {
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 2.2
+      },
+      "vauxhall|Astra": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.4
+      },
+      "vauxhall|Cascada": {
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "vauxhall|Combo Life": {
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 1.5
+      },
+      "vauxhall|Corsa": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.4
+      },
+      "vauxhall|Crossland X": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.2
+      },
+      "vauxhall|GTC": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.4
+      },
+      "vauxhall|Grandland X": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.2
+      },
+      "vauxhall|Insignia": {
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 1.6
+      },
+      "vauxhall|Kadjar": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.3
+      },
+      "vauxhall|Meriva": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.4
+      },
+      "vauxhall|Mokka": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.6
+      },
+      "vauxhall|Mokka X": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.4
+      },
+      "vauxhall|Tigra": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.4
+      },
+      "vauxhall|Vectra": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.85
+      },
+      "vauxhall|Viva": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.0
+      },
+      "vauxhall|Vivaro": {
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 1.6
+      },
+      "vauxhall|Zafira": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.4
+      },
+      "vauxhall|Zafira Tourer": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.4
+      },
+      "volkswagen|Amarok": {
+        "transmission": "Automatic",
+        "fuelType": "Diesel",
+        "engineSize": 3.0
+      },
+      "volkswagen|Arteon": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "volkswagen|Beetle": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.6
+      },
+      "volkswagen|CC": {
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "volkswagen|Caddy": {
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "volkswagen|Caddy Life": {
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "volkswagen|Caddy Maxi": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Diesel",
+        "engineSize": 1.6
+      },
+      "volkswagen|Caddy Maxi Life": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "volkswagen|California": {
+        "transmission": "Automatic",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "volkswagen|Caravelle": {
+        "transmission": "Automatic",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "volkswagen|Eos": {
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "volkswagen|Fox": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.2
+      },
+      "volkswagen|Golf": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.6
+      },
+      "volkswagen|Golf SV": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.5
+      },
+      "volkswagen|Jetta": {
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "volkswagen|Passat": {
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "volkswagen|Polo": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.2
+      },
+      "volkswagen|Scirocco": {
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "volkswagen|Sharan": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "volkswagen|Shuttle": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "volkswagen|T-Cross": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.0
+      },
+      "volkswagen|T-Roc": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.6
+      },
+      "volkswagen|Tiguan": {
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "volkswagen|Tiguan Allspace": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "volkswagen|Touareg": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Diesel",
+        "engineSize": 3.0
+      },
+      "volkswagen|Touran": {
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 1.6
+      },
+      "volkswagen|Up": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.0
+      }
+    },
+    "par_marque": {
+      "audi": {
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "bmw": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "ford": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.2
+      },
+      "hyundai": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.6
+      },
+      "mercedes": {
+        "transmission": "Semi-Auto",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      },
+      "skoda": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.4
+      },
+      "toyota": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.5
+      },
+      "vauxhall": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.4
+      },
+      "volkswagen": {
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.6
+      }
+    }
+  },
+  "bande_80": [
+    0.8875201009622227,
+    1.1285677559892302
+  ],
+  "metriques_test": {
+    "MAE (£)": 1282.9083251953125,
+    "RMSE (£)": 2226.9716796875,
+    "MAPE (%)": 7.693440467119217,
+    "MedAE (£)": 820.88818359375,
+    "R²": 0.9484647512435913
+  },
+  "versions": {
+    "scikit-learn": "1.6.1",
+    "xgboost": "3.4.1",
+    "pandas": "2.2.3",
+    "numpy": "2.5.5"
+  }
+}

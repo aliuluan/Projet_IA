@@ -1,0 +1,525 @@
+{
+  "description": "Annonces rédigées par l'équipe, annotées à la main. Kilométrage attendu en MILES. À relire et corriger : l'évaluation n'est valable que si ces annotations le sont.",
+  "exemples_few_shot": [
+    {
+      "id": "E1",
+      "categorie": "exemple",
+      "texte": "Je vends ma Ford Fiesta de 2018, diesel, boîte manuelle, 75000 miles, moteur 1.5 litre.",
+      "attendu": {
+        "brand": "ford",
+        "model": "Fiesta",
+        "year": 2018,
+        "mileage": 75000,
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 1.5
+      }
+    },
+    {
+      "id": "E2",
+      "categorie": "exemple",
+      "texte": "Mercedes C Class de 2020 à vendre, essence, automatique, 30000 miles, moteur 2 litres.",
+      "attendu": {
+        "brand": "mercedes",
+        "model": "C Class",
+        "year": 2020,
+        "mileage": 30000,
+        "transmission": "Automatic",
+        "fuelType": "Petrol",
+        "engineSize": 2.0
+      }
+    },
+    {
+      "id": "E3",
+      "categorie": "exemple",
+      "texte": "BMW Série 3 de 2016, diesel, boîte automatique, 96 000 km au compteur, 2.0 litres.",
+      "attendu": {
+        "brand": "bmw",
+        "model": "3 Series",
+        "year": 2016,
+        "mileage": 59652,
+        "transmission": "Automatic",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      }
+    }
+  ],
+  "annonces_test": [
+    {
+      "id": "T01",
+      "categorie": "standard",
+      "texte": "Audi A3 de 2017, essence, boîte manuelle, 38 000 miles, moteur 1.4 litre. Entretien à jour.",
+      "attendu": {
+        "brand": "audi",
+        "model": "A3",
+        "year": 2017,
+        "mileage": 38000,
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.4
+      }
+    },
+    {
+      "id": "T02",
+      "categorie": "standard",
+      "texte": "À vendre Volkswagen Golf diesel 2015, 62000 miles, boîte manuelle, 2.0 litres.",
+      "attendu": {
+        "brand": "volkswagen",
+        "model": "Golf",
+        "year": 2015,
+        "mileage": 62000,
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      }
+    },
+    {
+      "id": "T03",
+      "categorie": "standard",
+      "texte": "Toyota Yaris hybride 2019, automatique, 21 500 miles, 1.5 litre, première main.",
+      "attendu": {
+        "brand": "toyota",
+        "model": "Yaris",
+        "year": 2019,
+        "mileage": 21500,
+        "transmission": "Automatic",
+        "fuelType": "Hybrid",
+        "engineSize": 1.5
+      }
+    },
+    {
+      "id": "T04",
+      "categorie": "standard",
+      "texte": "Skoda Octavia 2016 essence 1.4, boîte manuelle, 54000 miles, très propre.",
+      "attendu": {
+        "brand": "skoda",
+        "model": "Octavia",
+        "year": 2016,
+        "mileage": 54000,
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.4
+      }
+    },
+    {
+      "id": "T05",
+      "categorie": "standard",
+      "texte": "Vauxhall Corsa 2014, essence, 1.2 litre, manuelle, 71000 miles.",
+      "attendu": {
+        "brand": "vauxhall",
+        "model": "Corsa",
+        "year": 2014,
+        "mileage": 71000,
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.2
+      }
+    },
+    {
+      "id": "T06",
+      "categorie": "standard",
+      "texte": "Hyundai Tucson diesel de 2018, boîte automatique, 33 000 miles, moteur 1.7 litre.",
+      "attendu": {
+        "brand": "hyundai",
+        "model": "Tucson",
+        "year": 2018,
+        "mileage": 33000,
+        "transmission": "Automatic",
+        "fuelType": "Diesel",
+        "engineSize": 1.7
+      }
+    },
+    {
+      "id": "T07",
+      "categorie": "standard",
+      "texte": "Ford Kuga 2017 diesel 2.0 litres, boîte semi-automatique, 58000 miles.",
+      "attendu": {
+        "brand": "ford",
+        "model": "Kuga",
+        "year": 2017,
+        "mileage": 58000,
+        "transmission": "Semi-Auto",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      }
+    },
+    {
+      "id": "T08",
+      "categorie": "standard",
+      "texte": "BMW X3 2018 diesel, boîte automatique, 45 000 miles, 2.0 litres.",
+      "attendu": {
+        "brand": "bmw",
+        "model": "X3",
+        "year": 2018,
+        "mileage": 45000,
+        "transmission": "Automatic",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      }
+    },
+    {
+      "id": "T09",
+      "categorie": "standard",
+      "texte": "Mercedes E Class 2016 diesel, automatique, 82 000 miles, 2.1 litres.",
+      "attendu": {
+        "brand": "mercedes",
+        "model": "E Class",
+        "year": 2016,
+        "mileage": 82000,
+        "transmission": "Automatic",
+        "fuelType": "Diesel",
+        "engineSize": 2.1
+      }
+    },
+    {
+      "id": "T10",
+      "categorie": "standard",
+      "texte": "Vauxhall Astra 2013 diesel 1.7 litre, manuelle, 90000 miles.",
+      "attendu": {
+        "brand": "vauxhall",
+        "model": "Astra",
+        "year": 2013,
+        "mileage": 90000,
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 1.7
+      }
+    },
+    {
+      "id": "T11",
+      "categorie": "abrege",
+      "texte": "VW Golf 1.6 TDI 2015 68k miles man.",
+      "attendu": {
+        "brand": "volkswagen",
+        "model": "Golf",
+        "year": 2015,
+        "mileage": 68000,
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 1.6
+      }
+    },
+    {
+      "id": "T12",
+      "categorie": "abrege",
+      "texte": "Merc A180 2017 essence auto 24k miles 1.6",
+      "attendu": {
+        "brand": "mercedes",
+        "model": "A Class",
+        "year": 2017,
+        "mileage": 24000,
+        "transmission": "Automatic",
+        "fuelType": "Petrol",
+        "engineSize": 1.6
+      }
+    },
+    {
+      "id": "T13",
+      "categorie": "abrege",
+      "texte": "Ford Fiesta 1.0 EcoBoost 2019 essence manuelle 12 500 miles",
+      "attendu": {
+        "brand": "ford",
+        "model": "Fiesta",
+        "year": 2019,
+        "mileage": 12500,
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.0
+      }
+    },
+    {
+      "id": "T14",
+      "categorie": "abrege",
+      "texte": "Audi A1 2016 1.4 TFSI 41k mi, boite auto, essence",
+      "attendu": {
+        "brand": "audi",
+        "model": "A1",
+        "year": 2016,
+        "mileage": 41000,
+        "transmission": "Automatic",
+        "fuelType": "Petrol",
+        "engineSize": 1.4
+      }
+    },
+    {
+      "id": "T15",
+      "categorie": "kilometres",
+      "texte": "Volkswagen Polo 2017, essence, manuelle, 64 000 km, 1.0 litre.",
+      "attendu": {
+        "brand": "volkswagen",
+        "model": "Polo",
+        "year": 2017,
+        "mileage": 39768,
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.0
+      }
+    },
+    {
+      "id": "T16",
+      "categorie": "kilometres",
+      "texte": "Toyota Auris hybride 2015, automatique, 120 000 km, 1.8 litre.",
+      "attendu": {
+        "brand": "toyota",
+        "model": "Auris",
+        "year": 2015,
+        "mileage": 74565,
+        "transmission": "Automatic",
+        "fuelType": "Hybrid",
+        "engineSize": 1.8
+      }
+    },
+    {
+      "id": "T17",
+      "categorie": "kilometres",
+      "texte": "Skoda Fabia 2018, 1.0 essence, manuelle, 45 000 kilomètres au compteur.",
+      "attendu": {
+        "brand": "skoda",
+        "model": "Fabia",
+        "year": 2018,
+        "mileage": 27962,
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.0
+      }
+    },
+    {
+      "id": "T18",
+      "categorie": "kilometres",
+      "texte": "BMW Série 1 2014 diesel 2.0 manuelle 150 000 km",
+      "attendu": {
+        "brand": "bmw",
+        "model": "1 Series",
+        "year": 2014,
+        "mileage": 93206,
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      }
+    },
+    {
+      "id": "T19",
+      "categorie": "manquant",
+      "texte": "Ford Focus essence de 2016, manuelle, 49 000 miles. Cylindrée non précisée.",
+      "attendu": {
+        "brand": "ford",
+        "model": "Focus",
+        "year": 2016,
+        "mileage": 49000,
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": null
+      }
+    },
+    {
+      "id": "T20",
+      "categorie": "manquant",
+      "texte": "Audi Q5 diesel, boîte automatique, 2.0 litres, 60 000 miles. Année non indiquée.",
+      "attendu": {
+        "brand": "audi",
+        "model": "Q5",
+        "year": null,
+        "mileage": 60000,
+        "transmission": "Automatic",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      }
+    },
+    {
+      "id": "T21",
+      "categorie": "manquant",
+      "texte": "Vends Hyundai I20 de 2017, 1.2 litre essence, boîte manuelle.",
+      "attendu": {
+        "brand": "hyundai",
+        "model": "I20",
+        "year": 2017,
+        "mileage": null,
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.2
+      }
+    },
+    {
+      "id": "T22",
+      "categorie": "manquant",
+      "texte": "Mercedes C Class 2018 diesel, 2.1 litres, 40 000 miles.",
+      "attendu": {
+        "brand": "mercedes",
+        "model": "C Class",
+        "year": 2018,
+        "mileage": 40000,
+        "transmission": null,
+        "fuelType": "Diesel",
+        "engineSize": 2.1
+      }
+    },
+    {
+      "id": "T23",
+      "categorie": "manquant",
+      "texte": "Toyota Yaris 2016, 1.3 litre, manuelle, 52 000 miles.",
+      "attendu": {
+        "brand": "toyota",
+        "model": "Yaris",
+        "year": 2016,
+        "mileage": 52000,
+        "transmission": "Manual",
+        "fuelType": null,
+        "engineSize": 1.3
+      }
+    },
+    {
+      "id": "T24",
+      "categorie": "piege",
+      "texte": "Ford Mondeo 2015 diesel 2.0, manuelle, 78 000 miles. Prix 6 500 £, 2 propriétaires, MOT jusqu'en 2021.",
+      "attendu": {
+        "brand": "ford",
+        "model": "Mondeo",
+        "year": 2015,
+        "mileage": 78000,
+        "transmission": "Manual",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      }
+    },
+    {
+      "id": "T25",
+      "categorie": "piege",
+      "texte": "Volkswagen Passat 2.0 TDI 150 ch, 2016, boîte automatique, 95 000 miles.",
+      "attendu": {
+        "brand": "volkswagen",
+        "model": "Passat",
+        "year": 2016,
+        "mileage": 95000,
+        "transmission": "Automatic",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      }
+    },
+    {
+      "id": "T26",
+      "categorie": "piege",
+      "texte": "Skoda Octavia vRS 2.0 essence, 2017, semi-automatique, 30 000 miles.",
+      "attendu": {
+        "brand": "skoda",
+        "model": "Octavia",
+        "year": 2017,
+        "mileage": 30000,
+        "transmission": "Semi-Auto",
+        "fuelType": "Petrol",
+        "engineSize": 2.0
+      }
+    },
+    {
+      "id": "T27",
+      "categorie": "piege",
+      "texte": "BMW 520d 5 Series de 2016, boîte automatique, 70 000 miles, diesel, 2.0 litres.",
+      "attendu": {
+        "brand": "bmw",
+        "model": "5 Series",
+        "year": 2016,
+        "mileage": 70000,
+        "transmission": "Automatic",
+        "fuelType": "Diesel",
+        "engineSize": 2.0
+      }
+    },
+    {
+      "id": "T28",
+      "categorie": "anglais",
+      "texte": "2017 Ford Fiesta 1.1 petrol, manual gearbox, 36,000 miles, one owner.",
+      "attendu": {
+        "brand": "ford",
+        "model": "Fiesta",
+        "year": 2017,
+        "mileage": 36000,
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.1
+      }
+    },
+    {
+      "id": "T29",
+      "categorie": "anglais",
+      "texte": "Selling my 2014 Vauxhall Mokka, 1.4 petrol, automatic transmission, 59,000 miles.",
+      "attendu": {
+        "brand": "vauxhall",
+        "model": "Mokka",
+        "year": 2014,
+        "mileage": 59000,
+        "transmission": "Automatic",
+        "fuelType": "Petrol",
+        "engineSize": 1.4
+      }
+    },
+    {
+      "id": "T30",
+      "categorie": "anglais",
+      "texte": "Mercedes-Benz A-Class 2019 petrol 1.3, semi-automatic gearbox, 9,800 miles.",
+      "attendu": {
+        "brand": "mercedes",
+        "model": "A Class",
+        "year": 2019,
+        "mileage": 9800,
+        "transmission": "Semi-Auto",
+        "fuelType": "Petrol",
+        "engineSize": 1.3
+      }
+    },
+    {
+      "id": "T31",
+      "categorie": "faute",
+      "texte": "Vends Toyota Aygo 2017 esence, boite manuel, 28000 miles, 1.0 L",
+      "attendu": {
+        "brand": "toyota",
+        "model": "Aygo",
+        "year": 2017,
+        "mileage": 28000,
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.0
+      }
+    },
+    {
+      "id": "T32",
+      "categorie": "faute",
+      "texte": "Volkwagen Up 2016 essance 1.0 manuelle 33000 miles",
+      "attendu": {
+        "brand": "volkswagen",
+        "model": "Up",
+        "year": 2016,
+        "mileage": 33000,
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.0
+      }
+    },
+    {
+      "id": "T33",
+      "categorie": "hors_perimetre",
+      "texte": "Peugeot 208 2018 essence 1.2 manuelle 25 000 miles",
+      "attendu": {
+        "brand": null,
+        "model": "208",
+        "year": 2018,
+        "mileage": 25000,
+        "transmission": "Manual",
+        "fuelType": "Petrol",
+        "engineSize": 1.2
+      }
+    },
+    {
+      "id": "T34",
+      "categorie": "hors_perimetre",
+      "texte": "Tesla Model 3 de 2019, électrique, automatique, 20 000 miles.",
+      "attendu": {
+        "brand": null,
+        "model": "Model 3",
+        "year": 2019,
+        "mileage": 20000,
+        "transmission": "Automatic",
+        "fuelType": null,
+        "engineSize": null
+      }
+    }
+  ]
+}

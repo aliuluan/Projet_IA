@@ -1,0 +1,62 @@
+# ============================================================
+#  .gitignore : projet « Cote des voitures d'occasion »
+# ============================================================
+
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+secrets.*
+# Clés copiées par erreur dans un notebook exporté ou un fichier de config
+*api_key*
+*apikey*
+
+# --- Environnements virtuels et dépendances ---------------------------------------
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# --- Python -----------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# --- Jupyter / Colab --------------------------------------------------------------
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+.virtual_documents/
+
+# --- Éditeurs et systèmes ---------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# --- Fichiers temporaires et archives ---------------------------------------------
+*.log
+*.tmp
+*.bak
+*.zip
+*.tar.gz
+
+# ============================================================
+#  Ce qui DOIT rester versionné (ne pas l'ajouter ci-dessus) :
+#   - data/raw/*.csv                  données Kaggle (CC0), pour reproduire
+#   - data/annonces_annotees.json     jeu annoté à la main
+#   - models/modele_prix.joblib       modèle entraîné (petit) : l'app le charge sans réentraîner
+#   - models/metadonnees.json
+#   - resultats/*.json                sorties du LLM mises en cache : tableaux refaisables sans clé
+#   - .env.example                    modèle de fichier .env, sans clé
+# ============================================================

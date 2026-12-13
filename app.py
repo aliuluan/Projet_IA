@@ -237,6 +237,6 @@ if lancer:
 
 st.divider()
 st.caption(
-    "Projet pédagogique — Régression × sorties structurées. "
+    "Projet IA — Régression × sorties structurées. "
     "Gemini transforme le texte en données structurées ; XGBoost estime ensuite le prix."
 )

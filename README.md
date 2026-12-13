@@ -153,7 +153,7 @@ Le modèle final se trompe en moyenne de ~1 280 £ (environ 7,7 % du prix). Le t
 
 ## 8. Utilisation d'un assistant d'IA
 
-Un assistant de programmation (Claude) a aidé à écrire et relire le code et les notebooks. Chaque choix (prétraitement, modèle, métriques, prompt, schéma) a été compris et peut être expliqué par les deux membres du binôme.
+Un assistant de programmation (Claude) a aidé à écrire et relire le code et les notebooks.
 
 ## 9. Reproductibilité
 

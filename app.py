@@ -91,8 +91,6 @@ with st.sidebar:
     st.header("À propos du modèle")
     st.write("**Modèle prédictif :** XGBoost")
     st.write(f"**Profondeur :** {meta.get('depth', 'Non indiquée')}")
-    st.write("**Devise :** GBP (£)")
-    st.write("**Kilométrage :** miles")
     st.caption(
         "Cette estimation est indicative. Elle ne constitue pas une expertise officielle "
         "du véhicule."
